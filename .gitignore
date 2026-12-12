@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store
+~$*.xlsx
+
+# scripts write their run output here; the committed examples live in
+# sample_output/ instead
+output/
